@@ -1,0 +1,32 @@
+# Secrets
+.claude/settings.local.json
+
+# Temp files
+*.log
+tmp_*.json
+tmp_*.js
+opencli_*.txt
+gen_ms.js
+gen_lt.js
+gen_lt.json
+tb_task_ids.txt
+sheet4_data.json
+current_tasks.json
+all_tasks.json
+tb_stage_*.json
+tb_ids.json
+err.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Large binaries
+*.xlsx
+*.png
+
+# Generated
+excel_data.json
+create_excel_tasks.py
+minutes_update_plan.json
+minutes_update_report.txt
